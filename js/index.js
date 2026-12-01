@@ -63,3 +63,36 @@ messageForm.addEventListener("submit", function(event) {
 
     messageForm.reset();
 });
+
+// Lesson 9 - Fetch GitHub repositories
+
+fetch("https://api.github.com/users/anna-ai-gif/repos")
+    .then(function(response) {
+        if (!response.ok) {
+            throw new Error("Unable to fetch repositories");
+        }
+
+        return response.json();
+    })
+    .then(function(data) {
+        const repositories = data;
+        console.log(repositories);
+
+        const projectSection = document.getElementById("Projects");
+
+        const projectList = projectSection.querySelector("ul");
+
+        for (let i = 0; i < repositories.length; i++) {
+            const project = document.createElement("li");
+
+            project.innerText = repositories[i].name;
+
+            projectList.appendChild(project);
+        }
+    })
+    .catch(function(error) {
+        console.log(error);
+
+        document.getElementById("Projects").querySelector("ul").innerText =
+            "Unable to load GitHub repositories.";
+    });
