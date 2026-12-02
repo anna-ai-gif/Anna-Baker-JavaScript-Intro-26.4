@@ -129,3 +129,24 @@ nav a:hover {
 #LeaveMessage button:hover {
     background-color: hotpink;
 }
+#Projects ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style-type: none;
+    padding: 0;
+}
+
+#Projects li {
+    background-color: white;
+    color: #8e44ad;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #Projects ul {
+        flex-direction: column;
+    }
+}
