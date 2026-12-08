@@ -129,3 +129,16 @@ nav a:hover {
 #LeaveMessage button:hover {
     background-color: hotpink;
 }
+.artButton {
+    display: inline-block;
+    background-color: #8e44ad;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.artButton:hover {
+    background-color: #6c3483;
+}
