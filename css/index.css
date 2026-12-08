@@ -142,3 +142,24 @@ nav a:hover {
 .artButton:hover {
     background-color: #6c3483;
 }
+#Projects ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style-type: none;
+    padding: 0;
+}
+
+#Projects li {
+    background-color: white;
+    color: #8e44ad;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #Projects ul {
+        flex-direction: column;
+    }
+}
