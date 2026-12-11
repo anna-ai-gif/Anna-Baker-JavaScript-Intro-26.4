@@ -19,6 +19,7 @@ h1 {
 h2 {
     color: #8e44ad;
     font-size: 28px;
+    font-weight: 600;
 }
 
 /* Add space around each section */
@@ -79,7 +80,13 @@ nav a:hover {
     text-align: center;
 }
 
+.connectLinks {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
 #Connect a {
-    display: inline-block;
-    margin: 10px 15px;
+    margin: 10px 0;
 }
