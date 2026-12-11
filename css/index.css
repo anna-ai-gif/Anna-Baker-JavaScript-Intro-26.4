@@ -19,6 +19,7 @@ h1 {
 h2 {
     color: #8e44ad;
     font-size: 28px;
+    font-weight: 600;
 }
 
 /* Add space around each section */
@@ -79,11 +80,16 @@ nav a:hover {
     text-align: center;
 }
 
-#Connect a {
-    display: inline-block;
-    margin: 10px 15px;
+.connectLinks {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
+#Connect a {
+    margin: 10px 0;
+}
 #Skills ul {
     display: flex;
     flex-wrap: wrap;
@@ -128,4 +134,68 @@ nav a:hover {
 
 #LeaveMessage button:hover {
     background-color: hotpink;
+}
+#messages ul {
+    list-style: none;
+    padding: 0;
+}
+
+#messages li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+#messages button {
+    background-color: #883DA5;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#messages button:hover {
+    background-color: hotpink;
+}
+@media (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #Experience ul {
+        flex-direction: column;
+    }
+
+    #LeaveMessage form {
+        max-width: 100%;
+    }
+
+    #LeaveMessage input,
+    #LeaveMessage textarea {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    #LeaveMessage button,
+    #messages button {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    #messages li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 }
