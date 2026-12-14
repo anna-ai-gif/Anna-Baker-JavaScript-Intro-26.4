@@ -5,7 +5,7 @@
         <title>Anna Baker's Portfolio</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Anna Baker's personal portfolio">
-        <meta name="keywords" content="Anna Baker, HTML, JavaScript, Portfolio">
+        <meta name="keywords" content="Anna Baker, HTML, CSS, JavaScript, Portfolio">
         <link rel="stylesheet" href="css/index.css">
     </head>
 
@@ -16,6 +16,8 @@
             <a href="#Skills">Skills</a>
             <a href="#Projects">Projects</a>
             <a href="#Connect">Connect</a>
+            <a href="#LeaveMessage">Leave a Message</a>
+            <a href="art.html">Open API Page</a>
         </nav>
 
         <h1>Anna Baker</h1>
@@ -49,14 +51,48 @@
 
         <section id="Connect">
             <h2>Connect</h2>
+
             <div class="connectLinks">
                 <a href="https://github.com/anna-ai-gif">
                     My GitHub
                 </a>
+
                 <a href="https://www.instagram.com/anna.baker">
                     Instagram
                 </a>
+
+                <a href="mailto:contact@solarscript.io">
+                    Email Me
+                </a>
+
+                <a href="art.html" class="artButton">
+                    Art I Like
+                </a>
             </div>
         </section>
+
+        <section id="LeaveMessage">
+            <h2>Leave a Message</h2>
+
+            <form name="leave_message">
+                <label for="usersName">Name:</label>
+                <input type="text" id="usersName" name="usersName" required>
+
+                <label for="usersEmail">Email Address:</label>
+                <input type="email" id="usersEmail" name="usersEmail" required>
+
+                <label for="usersMessage">Message:</label>
+                <textarea id="usersMessage" name="usersMessage" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="messages">
+            <h2>Messages</h2>
+            <ul></ul>
+        </section>
+
+        <script src="js/index.js"></script>
     </body>
 </html>
